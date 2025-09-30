@@ -1,0 +1,26 @@
+# Privacy Policy - Saya Bot
+
+Última atualização: 30/09/2025
+
+## 1. Coleta de Dados
+O Saya coleta apenas o necessário para seu funcionamento:
+- IDs de usuários e servidores
+- Logs de tickets e verificações
+- Comandos usados (para métricas e suporte)
+
+Não coletamos informações pessoais como nomes, emails ou senhas.
+
+## 2. Uso dos Dados
+Os dados coletados são utilizados exclusivamente para:
+- Gerenciar tickets e sistema de verificação
+- Executar comandos de moderação
+- Melhorar a experiência do usuário
+
+## 3. Compartilhamento de Dados
+Não compartilhamos dados com terceiros, exceto quando exigido por lei.
+
+## 4. Armazenamento
+Os dados ficam armazenados localmente no servidor do bot ou em banco de dados seguro (PostgreSQL + Drizzle ORM) e não são vendidos ou repassados.
+
+## 5. Alterações
+Esta política pode ser atualizada a qualquer momento. O uso contínuo do bot implica aceitação das mudanças.
